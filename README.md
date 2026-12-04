@@ -43,9 +43,10 @@ Antifreeze tastes sweet. A teaspoon or two can kill a cat. The early signs — w
 
 - Choose **propylene glycol** antifreeze rather than ethylene glycol where possible; it is safer for pets and wildlife.
 - Store containers securely, fix leaks, and clean spills. Sprinkle cat litter or sawdust over a washed spill so nothing sweet is left to lick.
+- **Winter walks:** wipe paws, legs and tummy when you get home. Rock salt (salt and grit) causes thirst, vomiting, lethargy and, in severe cases, convulsions and kidney damage; pets lick it off irritated feet. Wash with a mild pet-safe shampoo and warm water and dry thoroughly.
 - If you suspect exposure, **go to the vet at once, before signs appear**. Bring the packaging. The antidote works only in a narrow window of hours. **Never induce vomiting at home** and never watch and wait.
 
-Sources: [Merck Veterinary Manual](https://www.merckvetmanual.com/toxicology/ethylene-glycol-toxicosis/ethylene-glycol-toxicosis-in-animals); [ASPCA](https://www.aspca.org/pet-care/animal-poison-control); [RSPCA](https://www.rspca.org.uk/adviceandwelfare/pets/general/poisons).
+Sources: [Merck Veterinary Manual](https://www.merckvetmanual.com/toxicology/ethylene-glycol-toxicosis/ethylene-glycol-toxicosis-in-animals); [ASPCA](https://www.aspca.org/pet-care/animal-poison-control); [RSPCA — antifreeze poisoning in cats](https://www.rspca.org.uk/adviceandwelfare/pets/cats/health/poisoning/antifreeze); [RSPCA — cold weather care for pets](https://www.rspca.org.uk/adviceandwelfare/seasonal/winter/pets).
 
 ## 4. Pets and Christmas decorations
 
