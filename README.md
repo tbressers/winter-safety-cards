@@ -11,6 +11,8 @@
 5. [Hedgehogs in cold weather](#5-hedgehogs-in-cold-weather)
 6. [Feeding garden birds in winter](#6-feeding-garden-birds-in-winter)
 
+**Print all six as one page:** [open the single-file raw text](https://raw.githubusercontent.com/tbressers/winter-safety-cards/master/README.md) and use your browser's Print command; each card keeps its own sources.
+
 ---
 
 ## 1. Carbon monoxide
