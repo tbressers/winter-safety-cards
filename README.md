@@ -66,7 +66,7 @@ Sources: [RSPCA](https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas); 
 A saucer of milk is not a kindness: hedgehogs are lactose intolerant and milk gives them diarrhoea; bread fills them without feeding them.
 
 - Put out meaty tinned cat or dog food, crushed biscuits or specialist hedgehog food in shallow bowls — **not fish-based food**, which is toxic to them. Fresh water daily; wash bowls outside.
-- Before lighting a bonfire, check it with a broom handle rather than a fork, listen for a hiss, and check the centre and bottom two feet. Light from one side so anything missed can escape.
+- Build a bonfire on the day you light it. Before lighting, lift sections with a broom handle rather than a fork, listen for a hiss, and check the centre and bottom two feet; the most thorough check is to move the whole pile by hand. Light from one side so anything missed can escape.
 - Make the garden a larder and shelter: leaf and log piles, no slug pellets, drains covered, and a pond with a ramp.
 
 Source: [RSPCA — hedgehogs in winter](https://www.rspca.org.uk/adviceandwelfare/wildlife/hedgehogs).
