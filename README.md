@@ -56,7 +56,7 @@ Lily pollen brushed onto a cat's coat and swallowed during grooming can cause ki
 
 - Keep lilies out of a cat's reach, including the vase water.
 - Lock away dark chocolate, raisins and grapes (in pudding and mince pies), and xylitol.
-- Anchor the tree, use breakable baubles, keep tinsel high and out of reach, and never leave candles unattended.
+- Anchor the tree, use unbreakable (shatterproof) baubles rather than glass, keep tinsel high and out of reach, and never leave candles unattended.
 - If you suspect exposure, **go to the vet at once with the packaging**. Never induce vomiting, never wait to see if signs develop.
 
 Sources: [RSPCA](https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas); [Cats Protection](https://www.cats.org.uk/help-and-advice/caring-for-your-cat/home-and-environment/seasonal-advice/cats-at-christmas); [Cats Protection — poisonous plants](https://www.cats.org.uk/help-and-advice/caring-for-your-cat/home-and-environment/dangerous-plants).
