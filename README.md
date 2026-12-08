@@ -30,7 +30,7 @@ Sources: [UKHSA](https://ukhsa.blog.gov.uk/2025/11/18/how-to-protect-your-home-a
 
 Hypothermia is a body temperature below 35 °C. Its early face — confusion, slurred speech, tiredness — is easily filed under "had a long day", and the person may no longer be able to tell they are in danger. It can happen in a cold house as well as on the street. St Mungo's reported that last winter 43% of the people its outreach teams assessed had physical health needs including hypothermia and frostbite.
 
-- **Recognise it:** shivering, pale cold dry skin, slurred speech, slow breathing, tiredness, confusion. On black or brown skin, check palms or soles for blueness. Severe signs: shivering stops, breathing is slow, the person is not responding normally. Shivering alone is not hypothermia; the confusion is the danger.
+- **Recognise it:** shivering, pale cold dry skin, slurred speech, slow breathing, tiredness, confusion. On black or brown skin, check palms or soles for blueness. Severe signs: shivering stops, breathing is slow, the person is not responding normally. Shivering is an early warning; do not wait for confusion before seeking help.
 - **Call 999 or go to A&E** if you suspect it; do not drive there yourself.
 - **While help is coming:** get them sheltered, remove wet clothing, wrap them with the **head covered**, insulate them from the ground, and **stay with them**. If fully awake, give a warm non-alcoholic drink and sugary food. Handle them gently.
 - **Never:** give alcohol, rub arms or legs, apply direct heat or a hot water bottle against bare skin, or assume someone lying still in the cold is beyond help.
