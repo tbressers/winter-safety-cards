@@ -43,12 +43,12 @@ Sources: [NHS](https://www.nhs.uk/conditions/Hypothermia/); [NHS inform](https:/
 
 Antifreeze tastes sweet. A teaspoon or two can kill a cat. The early signs — wobbliness, drooling, seeming to recover hours later — are misleading: by the time a pet is clearly ill, the antidote may no longer help.
 
-- Choose **propylene glycol** antifreeze rather than ethylene glycol where possible; it is safer for pets and wildlife.
+- Choose **propylene glycol** antifreeze over ethylene glycol where possible: it is much less toxic, but not harmless — concentrated propylene glycol can still cause sedation, seizures and (in cats) anaemia, so store it securely and clean up spills.
 - Store containers securely, fix leaks, and clean spills. Sprinkle cat litter or sawdust over a washed spill so nothing sweet is left to lick.
 - **Winter walks:** wipe paws, legs and tummy when you get home. Rock salt (salt and grit) causes thirst, vomiting, lethargy and, in severe cases, convulsions and kidney damage; pets lick it off irritated feet. Wash with a mild pet-safe shampoo and warm water and dry thoroughly.
 - If you suspect exposure, **go to the vet at once, before signs appear**. Bring the packaging. The antidote works only in a narrow window of hours. **Never induce vomiting at home** and never watch and wait.
 
-Sources: [Merck Veterinary Manual](https://www.merckvetmanual.com/toxicology/ethylene-glycol-toxicosis/ethylene-glycol-toxicosis-in-animals); [ASPCA](https://www.aspca.org/pet-care/animal-poison-control); [RSPCA — antifreeze poisoning in cats](https://www.rspca.org.uk/adviceandwelfare/pets/cats/health/poisoning/antifreeze); [RSPCA — cold weather care for pets](https://www.rspca.org.uk/adviceandwelfare/seasonal/winter/pets).
+Sources: [Merck Veterinary Manual](https://www.merckvetmanual.com/toxicology/ethylene-glycol-toxicosis/ethylene-glycol-toxicosis-in-animals); [ASPCA](https://www.aspca.org/pet-care/animal-poison-control); [RSPCA — antifreeze poisoning in cats](https://www.rspca.org.uk/adviceandwelfare/pets/cats/health/poisoning/antifreeze); [RSPCA — cold weather care for pets](https://www.rspca.org.uk/adviceandwelfare/seasonal/winter/pets); [Merck — propylene glycol toxicosis](https://www.merckvetmanual.com/toxicology/ethylene-glycol-toxicosis/propylene-glycol-toxicosis-in-animals); [Pet Poison Helpline — garage poisons](https://www.petpoisonhelpline.com/pet-owners/poison-proof-your-home/garage/).
 
 ## 4. Pets and Christmas decorations
 
