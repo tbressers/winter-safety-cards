@@ -65,11 +65,11 @@ Sources: [RSPCA](https://www.rspca.org.uk/adviceandwelfare/seasonal/christmas); 
 
 A saucer of milk is not a kindness: hedgehogs are lactose intolerant and milk gives them diarrhoea; bread fills them without feeding them.
 
-- Put out meaty tinned cat or dog food, crushed biscuits or specialist hedgehog food in shallow bowls — **not fish-based food**, which is toxic to them. Fresh water daily; wash bowls outside.
+- Put out meaty tinned cat or dog food, crushed biscuits or specialist hedgehog food in shallow bowls — **choose meat-based over fish-based**: fish can cause loose stools and is best avoided, but it is not poisonous, so feed the hedgehog rather than withhold food if fish-flavoured is all you have. Fresh water daily; wash bowls outside.
 - Build a bonfire on the day you light it. Before lighting, lift sections with a broom handle rather than a fork, listen for a hiss, and check the centre and bottom two feet; the most thorough check is to move the whole pile by hand. Light from one side so anything missed can escape.
 - Make the garden a larder and shelter: leaf and log piles, no slug pellets, drains covered, and a pond with a ramp.
 
-Source: [RSPCA — hedgehogs in winter](https://www.rspca.org.uk/adviceandwelfare/wildlife/hedgehogs).
+Sources: [RSPCA — hedgehogs in winter](https://www.rspca.org.uk/adviceandwelfare/wildlife/hedgehogs); [RSPCA veterinary care guide](https://science.rspca.org.uk/documents/d/science/hedgehog-essential-care-vet-guide); [SSPCA — hedgehog advice](https://www.scottishspca.org/advice/hedgehog).
 
 ## 6. Feeding garden birds in winter
 
